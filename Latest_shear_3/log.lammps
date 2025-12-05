@@ -1,0 +1,1613 @@
+LAMMPS (2 Aug 2023)
+WARNING: Using I/O redirection is unreliable with parallel runs. Better to use the -in switch to read input files. (src/lammps.cpp:537)
+OMP_NUM_THREADS environment is not set. Defaulting to 1 thread. (src/comm.cpp:98)
+  using 1 OpenMP thread(s) per MPI task
+
+            dimension 3
+            units metal
+            boundary s s s
+            atom_style atomic
+            timestep 0.001
+            region myregion block 68.99870160458454 104.05292429799427 18.8561 52.9031 70.82899404011462 103.99718773638968  units box
+            create_box  4 myregion
+Created orthogonal box = (68.998702 18.8561 70.828994) to (104.05292 52.9031 103.99719)
+  8 by 6 by 4 MPI processor grid
+            mass 1 91.224
+            mass 2 63.546
+            mass 3 26.982
+            mass 4 58.693
+            pair_style eam/alloy 
+            pair_coeff * * ZrCuAlNi_Zhou04.eam.alloy Zr Cu Al Ni 
+Reading eam/alloy potential file ZrCuAlNi_Zhou04.eam.alloy with DATE: 2018-03-30
+            create_atoms 1 single 82.48849025787966 25.8276 76.66081891117479
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.58166842406877 25.4008 77.74793776504298
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.99975020057308 30.5156 75.42156137535817
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 73.97274343839543 29.6386 76.95609214899714
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 77.0142630372493 28.3769 77.8530893982808
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 80.18272945558739 28.3147 74.84281340974212
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.3527988538682 30.5923 73.46124928366763
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.4757306590258 26.8202 77.13638166189112
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.04170378223496 28.309 77.74555736389685
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.04998275071634 29.6296 76.56912171919771
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 81.40942876790831 30.5642 76.0090029799427
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.05832017191977 28.2977 75.23537260744985
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 84.91035369627507 27.9179 77.80103106017191
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 86.80202515759312 29.7676 77.7970982234957
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 84.745776504298 30.5517 74.70061031518624
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.28482991404012 27.8952 75.87135369627508
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 84.17285025787966 30.4881 77.67217891117478
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 90.10661014326648 28.3189 77.61370383954154
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.14382836676218 30.571 76.14748022922637
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 72.22485300859599 34.5975 78.60602063037248
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 73.52879375358167 32.5135 77.77608859598854
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.05832418338109 33.3403 75.83720011461318
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 73.05529994269341 35.3561 76.31038246418338
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 76.87358 33.822 78.34428
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 76.62265226361032 33.78 73.90959266475645
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.92317495702007 32.4516 76.60213684813753
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 77.89988785100287 35.3978 76.76928240687678
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 76.37465965616046 31.2702 78.34945478510029
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.6052076790831 31.4094 74.20734979942694
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.54778246418338 33.0305 76.51323404011461
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.30359553008596 33.456 73.31863220630373
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 81.73044108882522 35.1598 75.70317318051575
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.07434607449856 34.919 74.8334987965616
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.16349157593123 35.2966 78.39882223495702
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.83912842406878 35.1435 76.41149776504298
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.03435289398281 32.7588 75.54958555873925
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.11564074498568 32.4045 77.00866796561606
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.56433661891118 35.3829 74.2534053868195
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 82.86494246418339 32.7934 72.82899404011462
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 84.46201908309456 35.099 77.08183942693411
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 85.54724618911175 33.3464 74.27793386819484
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 83.81736957020057 33.2105 78.33268848137536
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.9266612034384 35.6572 78.073328252149
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 91.0929693982808 33.3848 76.8182358739255
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 91.00667782234957 30.9571 77.88341363896848
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.17673810888252 32.8437 78.40886131805156
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 88.22322859598854 33.2006 75.57815037249284
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.16252189111748 35.6618 75.02889868194842
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 92.8484359885387 35.0459 78.57321249283669
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 72.77116212034385 40.0089 77.96320882521489
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 73.1390064756447 37.2173 78.59598154727793
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.1417900859599 36.1716 74.78516630372494
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.0938699713467 38.1012 75.84641123209168
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 76.52971896848138 40.6131 76.55380435530087
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 74.44131747851003 38.3677 76.55214842406876
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 75.70546630372493 36.0685 77.73168893982809
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 77.7162641260745 38.0797 78.53502257879657
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.48321363896848 36.4203 73.3109735243553
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 77.62078584527221 37.0939 73.66906865329514
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.41832492836677 39.9813 74.75442808022923
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.61471449856734 40.2287 76.72943656160459
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 80.67081845272207 38.7951 74.35824653295128
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.99549031518625 37.3072 76.38303644699141
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.45935048710602 39.5091 77.64464905444126
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 87.1403487679083 39.5234 78.0317229799427
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 87.35395375358166 36.706 78.60684859598855
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.22617249283668 38.3916 73.73758280802292
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.98724481375359 37.5401 76.429713008596
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 84.38014515759312 40.3501 76.02721822349571
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 86.25268435530087 39.511 74.75101272206304
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 85.57066252148998 37.6235 76.37993157593124
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.07730005730659 36.8322 73.94881753581662
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 91.65844785100288 37.6477 77.05824240687679
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 89.48484808022923 39.4918 74.86351255014327
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.42318916905445 37.9942 76.52068573065903
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 91.88774148997135 40.7011 77.0094959312321
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 76.87035392550143 42.6315 74.8839012034384
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 74.2801441833811 42.2353 77.31812011461318
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 76.9365300286533 43.5779 77.48298876790831
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.26305100286534 42.5733 74.42220687679084
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.5587412034384 41.2944 74.064008252149
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.14683541547278 41.8321 76.83603713467048
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.78496710601719 44.7776 76.19053444126074
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.45755283667623 43.2455 76.73036802292263
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.91681369627507 43.4687 78.63179106017192
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.63237896848138 44.6299 77.20396435530085
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 86.46622848137537 41.998 77.93971530085959
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.5209605730659 42.1999 75.34973535816619
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.81958951289398 43.311 75.57639094555874
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 84.1552582808023 44.9637 77.79223392550144
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 84.02973306590258 42.16 78.11151816618911
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.17281409742121 40.9434 77.22911381088825
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 89.11104916905444 43.6579 76.80964573065903
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 91.33005679083095 44.7503 78.51297799426933
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.4505818338109 46.3762 78.30464114613181
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 81.5960058452722 46.1355 76.77538865329512
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 77.9580983381089 24.8313 81.74049146131806
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.99861535816619 23.2191 84.30169959885387
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 76.67887426934098 25.2807 83.7281264183381
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.53043575931233 25.5359 79.8649423495702
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 81.79731272206304 25.8373 79.0196929512894
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.14338538681949 23.7054 80.94812836676218
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 80.91128326647565 24.6868 82.73787954154727
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 84.38562515759313 22.2832 83.39569822349571
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 83.75135598853868 24.7645 83.66613249283667
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 83.8059241260745 24.1394 79.00458257879656
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.06773369627507 24.779 81.73811106017192
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.19599375358167 25.2115 83.01348859598853
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 86.92887444126076 22.6944 82.71417902578797
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 89.33727381088826 22.9437 82.33838613180515
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.89719977077364 23.6698 80.21392985673353
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.77573031518625 25.2944 80.9702764469914
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 91.88958687679083 24.2532 83.65878429799427
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 73.1512594842407 30.3263 79.18280217765043
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 74.85788435530087 27.1875 83.60041272206304
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 73.5220918051576 30.0408 81.8026923782235
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.34940893982808 26.7376 81.09933558739256
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 75.51704372492837 29.0549 79.72097982808023
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.32165306590258 29.8278 81.03723816618911
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.66422160458454 27.2814 80.39101100286534
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 76.26262343839542 29.2084 82.69917214899714
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 77.87448487106018 27.1155 82.90637054441261
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.57555340974213 29.0248 84.06614338108882
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 80.07701335243553 27.0538 82.2850858452722
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.20659610315187 28.4048 79.57080756446992
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.53320183381089 29.1273 80.6885611461318
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.63513191977079 26.6327 81.68056744985674
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.502256504298 29.3478 82.43029031518626
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 84.13958578796561 28.6802 83.51865111747851
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 84.23360429799428 26.7179 79.57991518624641
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.42140148997136 29.0328 80.1880559312321
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 85.79152395415473 27.4328 82.0051299713467
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.61396395415473 27.8916 84.06396997134671
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 88.91356802292263 30.2838 82.40141501432664
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 88.97094979942693 27.8878 81.51983862464184
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 86.85872899713468 26.3019 80.49647312320917
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.31617776504298 29.951 83.03739610315186
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.06197432664757 27.2578 78.75474395415473
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.8482077363897 26.6754 84.40436733524355
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 93.25122521489972 25.9668 82.03431575931232
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 92.80659226361033 29.4224 79.94163266475645
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 91.09976085959886 27.7176 80.64302303724929
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.4763088252149 30.0224 79.66830051575931
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 91.45049106017193 27.2951 83.42726441260744
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 94.49915375358167 28.6685 82.94124859598854
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 91.82819587392551 30.163 82.48793742120344
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 96.11294613180517 26.3406 84.12751633237822
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 95.00500790830947 27.3993 80.86201994269341
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 97.01198561604585 30.7075 83.62959851002866
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 97.39573306590259 28.1195 83.16831816618911
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 95.82122343839542 30.1117 80.71257214899714
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 73.20118108882522 33.307 81.19341318051575
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 71.39395776504298 35.8767 80.29227610315186
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 72.5018140974212 31.766 83.18891381088825
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.41497438395416 31.889 83.71436148997134
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 72.28121375358167 35.0001 83.23020859598854
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 75.1151005730659 34.5346 83.91017535816619
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.19382017191978 34.6243 79.75037260744986
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.17379398280802 35.7155 80.27695873925502
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.46277845272206 31.6328 80.78760653295129
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.26642905444128 32.8365 80.94109065902579
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 76.56905553008596 33.8956 82.45699220630372
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.99809014326648 31.496 83.17618383954155
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.33201822349571 34.7933 83.41577638968481
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.02292521489971 30.9194 78.78351575931232
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.77671329512894 33.622 78.95086830945559
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 80.85255633237823 31.5783 80.91583770773639
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 82.64055787965616 33.2562 80.2785111747851
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.32087472779371 34.2728 81.86706670487106
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.76106034383955 31.9795 83.50426521489972
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.6093759312321 31.684 82.71583495702005
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 84.05080194842408 34.3429 83.56439621776505
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.72021873925502 31.1202 78.74853421203439
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.77496252148997 34.187 79.45013157593122
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 87.29703432664758 31.5356 79.76610395415473
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.04339541547279 31.7408 80.55639713467049
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.03666876790831 34.5277 81.4992429799427
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 87.68324217765044 32.7848 82.88670636103153
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 87.7053547851003 35.3896 81.91436424068768
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 87.24648263610315 35.2992 84.34868664756448
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 90.47191054441261 34.7987 83.97682659025789
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.72008544412608 32.9053 81.39274590257881
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 91.74197965616047 31.8645 80.37217478510028
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 91.57945873925502 34.2763 80.2655742120344
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 92.8207400573066 33.1669 83.05105753581662
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 94.36455742120344 34.6512 81.41717088825214
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 94.26313140401147 31.4369 82.01340962750717
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 90.78787816618912 31.9028 84.3437188538682
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 99.14273805157593 32.8076 83.92404378223496
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 99.38127581661891 34.8228 81.82659988538681
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 96.02493604584527 33.3606 84.2552300286533
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 97.46032011461318 35.368 82.91775507163324
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 96.46730045845273 32.7307 81.75674028653296
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 96.27924492836677 34.5973 79.84734808022924
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 93.78705151862465 32.4147 79.32676469914041
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 71.33482979942694 40.0507 84.01211862464183
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 70.99870160458454 38.9676 79.27129100286534
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 74.25332320916905 36.2659 81.64310200573065
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 71.69138406876792 37.9606 82.09972504297994
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 73.96516618911176 39.2613 80.99625386819484
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 73.67435873925501 39.6431 83.69697421203439
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 74.58421272206304 37.2047 84.4376929512894
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.67564939828081 39.9827 79.1299158739255
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 75.90256876790832 37.4811 80.05444297994269
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.42734722063038 39.0236 81.55864951289398
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.12104916905444 36.3687 82.22764573065902
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 76.59720361031519 38.6517 83.27450475644699
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.56842103151862 37.6217 83.89123564469914
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.56426446991405 40.2656 84.45352779369628
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 80.11882246418338 36.4257 79.11387404011461
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 80.42786962750716 36.8722 82.02810601719197
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.86861501432665 36.5707 81.27279438395415
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.78464068767909 38.8299 80.35665042979943
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 83.78884194842408 39.0744 81.10823621776505
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 80.65857306590257 40.8238 81.97635816618912
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 84.66638 36.7988 83.94288
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.45667931232092 38.6398 83.48366957020058
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.43080979942694 39.6198 83.97599862464183
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 82.24912951289399 38.1404 78.71883094555875
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 84.74622034383954 39.5316 78.91702521489971
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 84.99490515759312 36.6565 79.3863782234957
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.19367793696276 37.5685 82.38464871060172
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.73201851002865 39.966 83.1104640687679
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 89.22384624641835 37.241 83.21075140401146
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 86.9759100286533 40.3004 82.50366876790831
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 87.80949702005731 38.4251 80.72488813753581
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 89.63548189111748 38.0686 79.29105868194843
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.67395220630372 35.9044 80.86957512893983
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 92.36786808022923 37.1575 80.13703255014327
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 93.21746504297995 39.8234 81.67570315186246
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.91503684813755 40.5585 80.36627553008596
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 91.37108979942694 39.4707 78.88307862464184
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 92.64231300859599 36.16 82.86818063037249
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 91.00570131805158 38.2875 81.92440332378224
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 92.42949031518626 39.9428 83.9682364469914
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 95.51615679083095 35.9237 84.11157799426934
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 99.16654618911174 37.8543 82.94673386819484
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 96.10236401146132 40.0984 83.60558750716332
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 97.01575656160459 39.9806 81.43010785100286
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 97.21716962750718 37.2676 80.40270601719197
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 95.46963908309456 37.6671 81.9941594269341
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 94.14292475644699 39.4523 79.19977547277936
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 94.60230699140402 36.824 79.1661393696275
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 99.03778372492837 40.4398 84.48881982808022
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 72.97832842406876 43.7036 82.19069776504297
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 71.86782756446992 41.0975 81.66183472779369
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.05553753581663 41.7791 83.17328595988539
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 73.67124166189112 42.148 79.96874853868195
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.6153293982808 41.2996 79.4549958739255
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.97945793696276 40.8944 84.33512871060172
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.42471730659025 43.2282 84.2482958166189
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 75.34623587392551 44.7351 78.94817742120344
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 76.45209982808024 42.5749 79.93614739255014
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 76.51842275071634 40.9155 81.6981617191977
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.6767623495702 44.2375 81.72827896848138
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.83917530085961 42.4777 82.52064206303726
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.40399020057308 44.5591 80.37000137535817
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.54451616045846 45.3641 83.30234510028653
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.0101759312321 44.1635 79.64563495702006
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.70599782234957 41.2687 79.36433363896849
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 83.15958229226361 41.0326 82.40338143266474
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.23571753581663 43.3135 81.3311659598854
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 84.0585458452722 43.5244 82.44622865329514
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 81.244596504298 44.9141 83.40553031518624
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.616828252149 42.5248 84.28824515759312
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 87.23936687679084 41.1411 80.37186429799428
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.29017094555874 43.7434 79.97350934097422
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 84.72993014326647 41.5937 80.90062383954154
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.14595558739256 44.945 83.80460974212035
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 86.55918481375359 43.015 82.64235300859599
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.22696183381089 42.8322 82.2417211461318
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 88.60271753581662 45.2394 81.15056595988538
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.4162388538682 45.8284 81.66048928366762
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 94.63554148997135 42.3429 82.60809593123209
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 88.97507742120344 43.1898 79.28609088825215
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 93.91751272206304 44.5452 80.6450929512894
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 91.9600929512894 41.9851 82.38744309455586
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 91.99413696275072 42.1446 79.44951060171921
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 91.37339868194843 44.4902 81.33799667621777
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 90.8366276790831 45.1628 83.63466979942693
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 93.48862618911176 43.9478 84.35541386819484
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 97.39910607449858 42.6983 82.70765879656162
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 94.94578229226362 41.9725 80.23618143266475
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 95.704376504298 44.9056 83.18881031518626
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 76.45226017191978 46.8194 83.79581260744986
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 78.5976329512894 48.2486 83.36268309455588
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 76.6676346704871 46.8193 80.80840916905444
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 82.91471719197708 47.2956 84.26206074498567
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 81.17874057306591 48.715 80.1898153581662
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.39226733524356 46.05 79.05260458452722
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 83.31699965616046 47.3274 79.32469478510028
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 81.32771593123209 49.3351 82.96867495702007
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 82.6544071060172 46.019 81.86137444126075
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.8982693982808 47.1121 81.69443587392551
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 83.78102790830945 48.7057 82.34293994269342
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.90701919770774 48.9954 81.04127449856733
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.9391205730659 49.6284 82.86269535816619
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 87.90020011461318 47.1345 82.15923507163325
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 86.24843163323783 50.8396 83.61127977077363
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.32593845272207 46.7149 79.27056653295129
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 88.26274011461318 48.762 80.06427507163323
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 86.7766947277937 48.0772 84.07038670487107
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 90.46192315186246 47.3647 81.92088446991403
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 93.53001100286534 46.6906 83.19936687679083
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 92.12303025787966 48.6653 84.31825891117478
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.19364521489972 46.2082 79.00023575931233
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 92.1576112320917 46.8587 80.28223702005731
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 77.83519426934097 24.6827 86.4732464183381
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.94300498567335 23.6679 87.26312561604585
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.8683382808023 24.5945 89.49511392550144
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 82.73415627507164 24.5583 89.86242017191978
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.39317885386819 23.479 85.16412928366762
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.40087375358166 22.0748 86.58936859598853
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.18359873925502 25.0143 86.47821421203439
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 83.98741959885388 23.469 88.12679724928367
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 86.82489787965616 23.7661 88.83895117478511
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 85.7829605730659 25.8126 89.2559353581662
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 86.53974412607451 21.5404 89.51550257879657
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 90.83232349570201 24.9997 87.47818968481376
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 86.54482676217765 24.0384 84.64778922636104
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 88.14421421203438 20.8561 87.8707488825215
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.34916034383954 23.5944 87.29686521489971
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.74159272206305 23.181 85.1239729512894
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 91.11032051575931 22.2285 88.19727782234958
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 87.39509071633239 21.391 85.09395919770775
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 88.45582108882523 25.755 85.78065318051577
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 90.63784928366762 25.7629 85.10348080229227
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 89.3736576504298 22.274 90.23904103151864
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 90.91262464183382 24.8973 90.04954040114613
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 92.8777188538682 23.8807 86.68116928366763
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 95.29224561604585 24.0209 85.72455851002866
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 93.33814641833811 23.995 89.42080401146131
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 95.4061224641834 25.3937 88.68567404011462
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.4682782808023 26.6206 86.49715392550142
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 74.42174005730661 28.2967 89.01085753581663
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 74.78428355300859 29.4844 85.14156722063038
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 76.41441644699141 26.3555 89.31803277936962
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 76.59222303724928 28.9838 88.2556493982808
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 74.03681197707736 30.8631 87.68766498567335
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.98383633237823 25.8945 84.8529177077364
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 80.13796057306591 26.2743 87.44993535816619
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 77.70488280802293 27.575 85.50193925501434
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 77.8002618338109 30.2822 85.31192114613181
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 81.15047799426935 28.1675 86.62186624641834
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 79.4410093982808 29.2372 87.9070758739255
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 78.358213008596 26.8436 88.4667806303725
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 81.52677679083095 27.314 89.92689799426934
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.95090762177651 26.0903 87.66893226361033
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.64978481375358 26.8129 84.62895300859599
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.58451111747851 30.3155 85.53340194842407
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 85.20143277936963 27.8069 86.54383048710602
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.81060194842408 29.594 85.55099621776505
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.63536435530087 29.8326 88.80169272206304
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 84.86459214899715 28.2797 88.80479759312321
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 90.13130446991404 30.137 88.49896779369628
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 90.28683776504299 27.5857 87.29955610315186
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 87.84858573065902 26.3923 88.13083358166189
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 87.34137879656161 29.4976 88.512111747851
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 87.65491478510029 28.4207 86.17652424068768
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 88.63634378223496 30.8556 85.58359736389684
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 90.17497512893983 27.6668 90.03618945558739
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 92.75911146131806 26.8293 86.93690716332378
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 95.50779799426934 28.1645 87.74158624641835
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 92.69632607449857 29.2795 88.1617787965616
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 94.22021232091691 26.3916 85.29857020057307
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 93.61857616045846 28.9842 85.39730510028653
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 91.08497169054442 29.3569 85.39233730659026
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 94.72847151862464 30.7394 87.8510846991404
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 93.07057335243555 26.6509 89.61744584527221
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 95.269088252149 28.5592 90.17580515759312
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 96.97553971346706 28.8035 85.8013523209169
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 99.42710418338109 28.3906 88.08188011461318
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 99.7392340974212 30.0005 85.75343381088825
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 97.37261610315187 26.1977 87.19212756446991
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 97.64855478510029 30.3446 88.41596424068767
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 97.99509696275071 27.3789 90.03267060171919
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 71.50501077363897 34.7186 85.57469673352435
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 73.80113203438397 33.0016 85.64000252148998
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 76.42855702005731 34.5567 86.61244813753582
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 74.08228521489971 35.6383 86.29647575931232
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 76.75236641833811 31.6675 86.92852401146132
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 73.30915008595989 34.2209 88.25792630372493
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 75.83461564469914 32.9413 88.87258727793697
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 75.96725707736391 35.8214 89.04366567335244
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 73.31608263610316 32.1065 90.12788664756447
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.57299323782235 31.1377 89.84793077363896
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.62588401146132 31.1605 86.17010750716334
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 78.276388252149 33.204 85.29960515759312
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 80.23451965616047 34.5817 87.84901478510028
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 79.94720739255015 31.9229 88.23826212034385
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 3 single 78.220816504298 33.8589 89.04025031518624
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 81.23013673352436 33.7919 85.79804045845272
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 2 single 82.7188223495702 34.9348 89.96363896848138
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 4 single 84.59685982808024 30.9117 87.62970739255015
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 85.57635553008596 35.055 86.24959220630372
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.60693335243553 32.7239 85.57200584527222
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 83.12612727793696 35.6088 87.56574704871059
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (104.05643 52.906505 104.0005)
+  create_atoms CPU = 0.000 seconds
+create_atoms 1 single 82.82238670487106 32.7121 88.46533169054442
+Created 1 atoms
+  using lattice units in orthogonal box = (68.995196 18.852695 70.825677) to (1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
+Total wall time: 0:00:00
