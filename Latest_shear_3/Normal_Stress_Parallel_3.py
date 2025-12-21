@@ -5,7 +5,7 @@ total_disp_steps = 349
 
 
 for size_of_cluster in [851]:
-    for i in range(3,21):
+    for i in range(8,21):
         STZ.Normal_Stress_Matrix_p(size_of_cluster,max_alpha,max_beta,total_disp_steps,i,80,10,3)
 
 for size_of_cluster in [1013]:
