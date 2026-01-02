@@ -3,7 +3,7 @@
 #SBATCH -A cdsphani_nsm
 #SBATCH --ntasks-per-node=48 # Number of tasks per node
 #SBATCH --nodes=4
-#SBATCH --time=24:00:00 # Time limit hrs:min:sec
+#SBATCH --time=02:00:00 # Time limit hrs:min:sec
 #SBATCH --partition=small
 
 echo "Number of Nodes Allocated      = $SLURM_JOB_NUM_NODES"

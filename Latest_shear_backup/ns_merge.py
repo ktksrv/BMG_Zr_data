@@ -1,7 +1,7 @@
 import numpy as np 
 no_task = 8
-no_atoms = 666
-total_disp_steps = 159
+no_atoms = 270
+total_disp_steps = 167
 batch_ns_size = int((total_disp_steps+1)/no_task)
 # ns = np.zeros([int(total_disp_steps+1), int(total_disp_steps+1)])
 ns = np.zeros([int(total_disp_steps+1), 350])
